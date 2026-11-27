@@ -81,7 +81,7 @@ M.opts = {
     list = { cycle = { from_top = true }},
   },
   sources = {
-    default = { "lsp", "path", "snippets", "buffer", "codecompanion" },
+    default = { "lsp", "path", "snippets", "buffer" },
   },
   cmdline = {
     enabled = false,
